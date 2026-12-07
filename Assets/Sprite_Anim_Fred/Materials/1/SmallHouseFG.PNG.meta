@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 5955326f6a7ee40039344da0c1652cd4
+guid: b85b2b6f646a5490fa14835a5c38b0d2
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -6096015915978782502
-    second: IMG_0721_0
+      213: -4616071676843436663
+    second: SmallHouseFG_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -102,13 +102,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: IMG_0721_0
+      name: SmallHouseFG_0
       rect:
         serializedVersion: 2
-        x: 236
-        y: 217
-        width: 1286
-        height: 1416
+        x: 1510
+        y: 185
+        width: 1714
+        height: 965
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -117,8 +117,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ad805fe82d9966ba0800000000000000
-      internalID: -6096015915978782502
+      spriteID: 9855104544b60ffb0800000000000000
+      internalID: -4616071676843436663
       vertices: []
       indices: 
       edges: []
@@ -127,7 +127,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 859dcfc9ce65946209c67ffd21386353
+    spriteID: 3bb4e904035de472681827c8e1df49f5
     internalID: 0
     vertices: []
     indices: 
@@ -137,7 +137,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      IMG_0721_0: -6096015915978782502
+      SmallHouseFG_0: -4616071676843436663
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
