@@ -350,7 +350,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c579b380ac04b1f4d814cd058a17a8e5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LoadSceneOnAnyKey
-  sceneName: OpeningScreen 7
+  sceneName: Opening7
 --- !u!4 &655389553
 Transform:
   m_ObjectHideFlags: 0

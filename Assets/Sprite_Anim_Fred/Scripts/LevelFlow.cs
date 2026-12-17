@@ -2,7 +2,7 @@ using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.SceneManagement;
 
-// Fills the time slider. If time runs out you lose,
+// Fills the time slider. If time runs out you lose (goes to the lose scene),
 // if the goal is touched before that you win.
 public class LevelFlow : MonoBehaviour
 {
@@ -10,9 +10,9 @@ public class LevelFlow : MonoBehaviour
     public Slider timeSlider;
     public float duration = 30f;
 
-    [Header("Screens (keep them off in the scene)")]
-    public GameObject winPanel;
-    public GameObject losePanel;
+    [Header("Lose")]
+    [Tooltip("Scene to load when you lose. Must be added in Build Settings.")]
+    public string loseSceneName;
 
     float timer;
     bool finished;
@@ -20,9 +20,6 @@ public class LevelFlow : MonoBehaviour
     void Start()
     {
         Time.timeScale = 1f;
-
-        if (winPanel != null) winPanel.SetActive(false);
-        if (losePanel != null) losePanel.SetActive(false);
 
         if (timeSlider != null)
         {
@@ -49,9 +46,6 @@ public class LevelFlow : MonoBehaviour
     {
         if (finished) return;
         finished = true;
-
-        if (winPanel != null) winPanel.SetActive(true);
-        Time.timeScale = 0f;
     }
 
     public void Lose()
@@ -59,8 +53,8 @@ public class LevelFlow : MonoBehaviour
         if (finished) return;
         finished = true;
 
-        if (losePanel != null) losePanel.SetActive(true);
-        Time.timeScale = 0f;
+        Time.timeScale = 1f;
+        SceneManager.LoadScene(loseSceneName);
     }
 
     // Hook this to the restart buttons (OnClick)

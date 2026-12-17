@@ -176,7 +176,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 6666923810521363758, guid: 9f2126b1d94f54defa805c40bd13affd, type: 3}
+  m_Sprite: {fileID: 2234933658795698178, guid: 9bdf483007b3a48ff8991e29540fdac2, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -320,7 +320,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c579b380ac04b1f4d814cd058a17a8e5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LoadSceneOnAnyKey
-  sceneName: OpeningScreen 5
+  sceneName: Opening2
 --- !u!4 &655389553
 Transform:
   m_ObjectHideFlags: 0
@@ -414,7 +414,7 @@ Canvas:
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
   m_UseReflectionProbes: 0
-  m_AdditionalShaderChannelsFlag: 0
+  m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
   m_SortingOrder: 0

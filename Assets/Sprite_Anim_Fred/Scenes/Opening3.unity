@@ -176,7 +176,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 7271960636892623830, guid: 591e5bf05ea0542868ad9fc291a51027, type: 3}
+  m_Sprite: {fileID: 2880264199207376812, guid: 5195118fecbf240418ad782cd8bb0637, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -320,7 +320,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c579b380ac04b1f4d814cd058a17a8e5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LoadSceneOnAnyKey
-  sceneName: OpeningScreen 3
+  sceneName: Opening4
 --- !u!4 &655389553
 Transform:
   m_ObjectHideFlags: 0
